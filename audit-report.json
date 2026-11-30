@@ -85,7 +85,8 @@
   },
   {
     "slug": "chess-com",
-    "verdict": "ok"
+    "verdict": "dead",
+    "detail": "unreachable: TimeoutError"
   },
   {
     "slug": "lichess",
@@ -141,7 +142,7 @@
   },
   {
     "slug": "whatsapp-web",
-    "verdict": "login-walled"
+    "verdict": "ok"
   },
   {
     "slug": "canva",
@@ -245,7 +246,7 @@
   },
   {
     "slug": "3d-house-editor",
-    "verdict": "blocked"
+    "verdict": "ok"
   },
   {
     "slug": "bundle",
@@ -253,7 +254,8 @@
   },
   {
     "slug": "colorbeta",
-    "verdict": "ok"
+    "verdict": "dead",
+    "detail": "HTTP 526"
   },
   {
     "slug": "devdocs",
@@ -369,7 +371,7 @@
   },
   {
     "slug": "versus",
-    "verdict": "ok"
+    "verdict": "none"
   },
   {
     "slug": "alarmdj",
@@ -687,7 +689,7 @@
   },
   {
     "slug": "coolors",
-    "verdict": "ok"
+    "verdict": "blocked"
   },
   {
     "slug": "shots",
