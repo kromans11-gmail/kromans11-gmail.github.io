@@ -85,8 +85,7 @@
   },
   {
     "slug": "chess-com",
-    "verdict": "dead",
-    "detail": "unreachable: TimeoutError"
+    "verdict": "blocked"
   },
   {
     "slug": "lichess",
@@ -254,8 +253,7 @@
   },
   {
     "slug": "colorbeta",
-    "verdict": "dead",
-    "detail": "HTTP 526"
+    "verdict": "ok"
   },
   {
     "slug": "devdocs",
@@ -403,7 +401,7 @@
   },
   {
     "slug": "passky",
-    "verdict": "ok"
+    "verdict": "none"
   },
   {
     "slug": "pasteepad",
@@ -697,7 +695,7 @@
   },
   {
     "slug": "remove-bg",
-    "verdict": "ok"
+    "verdict": "blocked"
   },
   {
     "slug": "haikei",
