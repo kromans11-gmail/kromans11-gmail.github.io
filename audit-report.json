@@ -982,7 +982,8 @@
   },
   {
     "slug": "iqmaxxing",
-    "verdict": "ok"
+    "verdict": "dead",
+    "detail": "HTTP 530"
   },
   {
     "slug": "kromans-series-aristotle",
